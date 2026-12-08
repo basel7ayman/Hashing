@@ -52,7 +52,6 @@ HashTable::~HashTable() {
       current = current->next;
       delete temp;
     }
-    std::cout << std::endl;
   }
   delete[] table;
 }
